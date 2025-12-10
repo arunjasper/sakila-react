@@ -1,0 +1,28 @@
+/* The flip card container - set the width and height to whatever you want. We have added the border property to demonstrate that the flip itself goes out of the box on hover (remove perspective if you don't want the 3D effect */
+.card {
+    background-color: transparent;
+    width: 300px;
+    height: 200px;
+    border: 1px solid #f1f1f1;
+    perspective: 1000px;
+    border-radius: 15px;
+    text-align: center;
+    /* Remove this if you don't want the 3D effect */
+}
+
+/* Position the front and back side */
+.card-front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    /* Safari */
+    backface-visibility: hidden;
+    border-radius: 15px;
+}
+
+/* Style the front side (fallback if image is missing) */
+.card-front {
+    background-color: #d4d9dd;
+    color: black;
+}
